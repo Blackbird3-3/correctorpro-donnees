@@ -4,10 +4,10 @@ Le fichier `dico.txt` est une base de données dérivée des sources ci-dessous.
 licence **Creative Commons Attribution - Partage dans les mêmes conditions 4.0 International (CC BY-SA 4.0)**,
 https://creativecommons.org/licenses/by-sa/4.0/deed.fr . Vous pouvez le copier, le modifier et le
 redistribuer, y compris commercialement, à condition de citer ces sources et de partager vos
-modifications sous la même licence. Cette licence concerne `dico.txt` et `contexte_fr.bin` (voir Google Books Ngram),
+modifications sous la même licence. Cette licence concerne `dico.txt`, `contexte_fr.bin` et `contexte_en.bin` (voir Google Books Ngram),
 pas le logiciel CorrectorPro.
 
-`dico.txt`, `contexte_fr.bin` et les listes de noms se téléchargent librement, avec les fichiers d'origine de Dicollecte et
+`dico.txt`, `contexte_fr.bin`, `contexte_en.bin` et les listes de noms se téléchargent librement, avec les fichiers d'origine de Dicollecte et
 les textes complets des licences : https://github.com/Blackbird3-3/correctorpro-donnees . Publié par Blackbird Software.
 
 Les données d'origine ont été modifiées : filtrées, combinées, converties et complétées à la main. Elles sont fournies sans
@@ -69,26 +69,26 @@ Parties « train » et « dev » seulement ; sert à calculer les poids des choi
 Corpus parallèle Europarl v10, parties française et anglaise, Philipp Koehn, « Europarl: A Parallel Corpus for
 Statistical Machine Translation », MT Summit 2005, https://www.statmt.org/europarl/ . Textes des débats du
 Parlement européen ; « pas de restriction de droit d'auteur connue ». Sert à calculer les poids des choix de
-contexte (table C de `dico.txt`) et les statistiques de `contexte_fr.bin`, et à entraîner les modèles de correction ; aucune phrase n'est
+contexte (table C de `dico.txt`) et les statistiques de `contexte_fr.bin` et `contexte_en.bin`, et à entraîner les modèles de correction ; aucune phrase n'est
 copiée dans ces fichiers.
 
 ## Tatoeba
 
 Phrases françaises et anglaises de Tatoeba, https://tatoeba.org , contributeurs de Tatoeba, licence Creative Commons
 Attribution 2.0 France (CC BY 2.0 FR), https://creativecommons.org/licenses/by/2.0/fr/ . Sert à
-calculer les poids des choix de contexte (table C de `dico.txt`) et les statistiques de `contexte_fr.bin`, et à entraîner les modèles de
+calculer les poids des choix de contexte (table C de `dico.txt`) et les statistiques de `contexte_fr.bin` et `contexte_en.bin`, et à entraîner les modèles de
 correction ; aucune phrase n'est copiée dans ces fichiers.
 
-## Google Books Ngram (fichier `contexte_fr.bin`)
+## Google Books Ngram (fichiers `contexte_fr.bin` et `contexte_en.bin`)
 
-Le fichier `contexte_fr.bin` (statistiques de suites de 1 à 3 mots) est tiré en partie (mots seuls et paires de mots) du Google Books Ngram Corpus,
-version 3 (export du 17 février 2020, partie française, années 1990 à 2019), https://books.google.com/ngrams ,
+Les fichiers `contexte_fr.bin` et `contexte_en.bin` (statistiques de suites de 1 à 3 mots) sont tirés en partie (mots seuls et paires de mots) du Google Books Ngram Corpus,
+version 3 (export du 17 février 2020, parties française et anglaise, années 1990 à 2019), https://books.google.com/ngrams ,
 publié par Google sous licence **Creative Commons Attribution 3.0 Unported**
 (https://creativecommons.org/licenses/by/3.0/) : Jean-Baptiste Michel et al., « Quantitative Analysis of Culture
 Using Millions of Digitized Books », Science 331 (2011), et Yuri Lin et al., « Syntactic Annotations for the
 Google Books Ngram Corpus », ACL 2012. Les comptes ont été filtrés (mots du dictionnaire), élagués et convertis
 en probabilités ; ils sont mélangés avec des comptes tirés d'Europarl v10 et de Tatoeba (voir ces sections).
-Le fichier contient aussi la liste de ses mots, reprise de `dico.txt` : il est donc distribué, comme lui, sous licence
+Chaque fichier contient aussi la liste de ses mots, reprise de `dico.txt` : ils sont donc distribués, comme lui, sous licence
 **CC BY-SA 4.0** (https://creativecommons.org/licenses/by-sa/4.0/deed.fr), en citant ces sources.
 
 ## Noms de lieux (fichier `noms_libres.txt`)

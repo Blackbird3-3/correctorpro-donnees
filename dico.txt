@@ -199562,7 +199562,6 @@ P	rollout	99
 P	rollouts	99
 P	rostering	99
 P	runtimes	99
-P	ryanair	99
 P	saas	99
 P	sandboxed	99
 P	sandboxes	99
