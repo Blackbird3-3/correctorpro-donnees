@@ -21,14 +21,14 @@ Ces fichiers sont ceux livrés avec CorrectorPro et CorrectorPro Dev, version 1.
 
 - `dico.txt` est tiré de wordfreq (Robyn Speer), du dictionnaire Dicollecte / Grammalecte (Olivier R. et contributeurs), de SCOWL
   (Kevin Atkinson et contributeurs), de corpus Universal Dependencies, d'Europarl et de Tatoeba. Ces sources ont été filtrées,
-  combinées et complétées à la main par Blackbird Software.
+  combinées et complétées à la main par Blackbird Works.
 - `contexte_fr.bin` (et `contexte_en.bin` pour l'anglais) est tiré de Google Books Ngram, d'Europarl et de Tatoeba, pour les mots de `dico.txt`. Les comptes ont été filtrés et
   convertis en probabilités.
 - `noms_libres.txt` : Insee et DGCL (Code officiel géographique 2026, repris par Etalab) et GeoNames.
 - `prenoms_libres.txt` : Insee, Fichier des prénoms, édition 2025.
 
 **Pour réutiliser ces fichiers :** citez les sources, indiquez vos modifications et, pour `dico.txt`, `contexte_fr.bin` et `contexte_en.bin`, partagez votre
-version sous la même licence. Exemple : « Données de CorrectorPro 1.0.3, Blackbird Software, CC BY-SA 4.0,
+version sous la même licence. Exemple : « Données de CorrectorPro 1.0.3, Blackbird Works, CC BY-SA 4.0,
 https://github.com/Blackbird3-3/correctorpro-donnees ».
 
 Ces données sont fournies sans garantie. Le logiciel CorrectorPro, ses modèles de correction, son nom et son logo ne font pas partie de ce
@@ -53,10 +53,10 @@ These are the files shipped with CorrectorPro and CorrectorPro Dev, version 1.0.
 | `sources/dicollecte/` | Original, unmodified Dicollecte 7.0 dictionary | [MPL 2.0](licences/MPL-2.0.txt) |
 
 Sources, authors and licences are listed in [LICENCES.md](LICENCES.md) (in French). The source data was filtered, combined and completed by
-hand by Blackbird Software.
+hand by Blackbird Works.
 
 **To reuse these files:** credit the sources, state your changes and, for `dico.txt`, `contexte_fr.bin` and `contexte_en.bin`, share your version under the
-same licence. Example: "CorrectorPro data 1.0.3, Blackbird Software, CC BY-SA 4.0,
+same licence. Example: "CorrectorPro data 1.0.3, Blackbird Works, CC BY-SA 4.0,
 https://github.com/Blackbird3-3/correctorpro-donnees".
 
 This data comes without any warranty. The CorrectorPro software, its correction models, name and logo are not part of this repository and
